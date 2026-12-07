@@ -32,7 +32,6 @@ The application provides an interactive dark-themed GUI where users can manually
 | Scikit-learn | Machine Learning |
 | Pandas | Dataset processing |
 | NumPy | Numerical operations |
-| NLTK / Text Processing | Text preprocessing where applicable |
 | Joblib | Model serialization |
 | CSV | Dataset and feedback storage |
 
@@ -71,7 +70,7 @@ SpamGuard uses a supervised machine learning approach.
 ## 📂 Project Structure
 
 ```text
-Spam Message Detector/
+SpamGuard/
 │
 ├── main.py
 ├── SpamGuard.py
@@ -98,53 +97,19 @@ Spam Message Detector/
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the Repository
 
-```bash
-git clone <https://github.com/JoydeepTheDeveloper/SpamGuard.git>
-```
+git clone https://github.com/JoydeepTheDeveloper/SpamGuard.git
 
-### 2. Navigate to the Project Directory
+cd SpamGuard
 
-```bash
-cd "Spam Message Detector"
-```
-
-### 3. Create a Virtual Environment
-
-```bash
 python -m venv env
-```
 
-### 4. Activate the Virtual Environment
-
-**Windows PowerShell:**
-
-```powershell
 .\env\Scripts\Activate.ps1
-```
 
-### 5. Install Dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
-If you do not have a `requirements.txt` file yet, you can install the main dependencies using:
-
-```bash
-pip install customtkinter pandas numpy scikit-learn joblib
-```
-
----
-
-## ▶️ Running the Application
-
-Execute the following command:
-
-```bash
 python main.py
-```
+
 
 On the first execution, if a saved model is unavailable, SpamGuard trains a new model using the provided dataset and saves it.
 
